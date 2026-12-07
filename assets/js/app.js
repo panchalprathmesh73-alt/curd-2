@@ -13,41 +13,24 @@ const updateBtn = document.getElementById('updateBtn');
 const studentContainer = document.getElementById('studentContainer');
 
 const defaultStudentArr = [
-    {
-        stdid: 101,
-        name: "Mina Kumar",
-        email: "mk@gmail.com",
-        phone: "2456789430",
-        year: "2025-26",
-        department: "Computer Science",
-        feesStatus: "Paid"
-    },
-    {
-        stdid: 102,
-        name: "Nita Singh",
-        email: "ns@gmail.com",
-        phone: "8739882260",
-        year: "2025-26",
-        department: "IT",
-        feesStatus: "Pending"
-    },
+    ,
     {
         stdid: 103,
-        name: "Rahul Sharma",
-        email: "rahul@gmail.com",
-        phone: "9876543210",
-        year: "2026-27",
-        department: "Mechanical",
-        feesStatus: "Partial"
+        name: "Neha Verma",
+        email: "neha@gmail.com",
+        phone: "9876543212",
+        year: "2024-25",
+        department: "Electrical",
+        feesStatus: "Paid"
     },
     {
         stdid: 104,
-        name: "Priya Patil",
+        name: "Priya Singh",
         email: "priya@gmail.com",
-        phone: "8765432109",
-        year: "2026-27",
+        phone: "9876543213",
+        year: "2022-23",
         department: "Civil",
-        feesStatus: "Paid"
+        feesStatus: "Pending"
     },
     {
         stdid: 105,
@@ -57,6 +40,51 @@ const defaultStudentArr = [
         year: "2024-25",
         department: "Electrical",
         feesStatus: "Pending"
+    },
+    {
+        stdid: 106,
+        name: "Rahul Kumar",
+        email: "rahul@gmail.com",
+        phone: "9876543215",
+        year: "2023-24",
+        department: "Computer Science",
+        feesStatus: "Paid"
+    },
+    {
+        stdid: 107,
+        name: "Sneha Joshi",
+        email: "sneha@gmail.com",
+        phone: "9876543216",
+        year: "2024-25",
+        department: "Information Technology",
+        feesStatus: "Pending"
+    },
+    {
+        stdid: 108,
+        name: "Karan Mehta",
+        email: "karan@gmail.com",
+        phone: "9876543217",
+        year: "2022-23",
+        department: "Mechanical",
+        feesStatus: "Paid"
+    },
+    {
+        stdid: 109,
+        name: "Pooja Deshmukh",
+        email: "pooja@gmail.com",
+        phone: "9876543218",
+        year: "2023-24",
+        department: "Civil",
+        feesStatus: "Pending"
+    },
+    {
+        stdid: 110,
+        name: "Sahil More",
+        email: "sahil@gmail.com",
+        phone: "9876543219",
+        year: "2024-25",
+        department: "Electronics",
+        feesStatus: "Paid"
     }
 ];
 
